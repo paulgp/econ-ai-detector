@@ -1,0 +1,33 @@
+{
+ "default_target_fpr": "0.001",
+ "operating_points": {
+  "0.001": {
+   "rule": "ensemble:k2",
+   "lr_k2_min": 0.33489,
+   "nn_margin_k2_min": 7.4827,
+   "fpr_pre2020_test": 0.0,
+   "fpr_journals_2020_24": 0.0006299212598425197,
+   "fpr_nber_2022": 0.001669449081803005,
+   "recall_of_pangram3_2026_nber": 0.3351063829787234
+  },
+  "0.005": {
+   "rule": "ensemble:k2",
+   "lr_k2_min": 0.18983,
+   "nn_margin_k2_min": -3.7104,
+   "fpr_pre2020_test": 0.00599250936329588,
+   "fpr_journals_2020_24": 0.0031496062992125984,
+   "fpr_nber_2022": 0.025041736227045076,
+   "recall_of_pangram3_2026_nber": 0.5478723404255319
+  },
+  "0.01": {
+   "rule": "ensemble:k2",
+   "lr_k2_min": 0.14309,
+   "nn_margin_k2_min": -5.4591,
+   "fpr_pre2020_test": 0.014232209737827715,
+   "fpr_journals_2020_24": 0.006299212598425197,
+   "fpr_nber_2022": 0.035058430717863104,
+   "recall_of_pangram3_2026_nber": 0.6648936170212766
+  }
+ },
+ "description": "Paper flagged if its 2nd-highest window LR probability >= lr_k2_min AND its 2nd-highest window NN logit margin >= nn_margin_k2_min. Thresholds calibrated on ~6.9k pre-2020 NBER/journal papers (prose-gated windows) to the target paper-level false-positive rate."
+}

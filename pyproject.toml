@@ -1,0 +1,28 @@
+[project]
+name = "econ-ai-detector"
+version = "0.1.0"
+description = "Open detector of AI-generated text in economics working papers (TF-IDF LR + DistilRoBERTa ensemble)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "scikit-learn>=1.9,<2",
+    "numpy>=2",
+    "scipy>=1.14",
+    "joblib>=1.4",
+    "pysbd>=0.3.4",
+    "torch>=2.4",
+    "transformers>=5,<6",
+    "pymupdf>=1.24",
+]
+
+[project.scripts]
+econ-ai-detect = "econ_ai_detector.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["econ_ai_detector"]
+include-package-data = true
