@@ -17,7 +17,7 @@ def main():
                          "(front matter, tables, math) are dropped first")
     ap.add_argument("--nn", default=None,
                     help="local directory or Hugging Face id of the DistilRoBERTa half "
-                         "(default: paulgp/econ-ai-detector-distilroberta-v3)")
+                         "(default: paulgp85/econ-ai-detector-distilroberta-v3)")
     ap.add_argument("--target-fpr", default="0.001", choices=["0.001", "0.005", "0.01"],
                     help="operating point (paper-level false-positive rate); default 0.001")
     ap.add_argument("--json", action="store_true", help="print the full result as JSON")

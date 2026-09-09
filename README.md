@@ -13,7 +13,7 @@ Two window-level scorers and one paper-level rule.
 | Component | What it is | Output |
 |---|---|---|
 | LR | word (1–2 gram) + character (3–5 gram) TF-IDF logistic regression, `models/lr_v3.joblib` | P(AI) per 250-word window |
-| NN | DistilRoBERTa-base fine-tuned classifier, hosted on Hugging Face as `paulgp/econ-ai-detector-distilroberta-v3` | logit margin (AI − human) per window |
+| NN | DistilRoBERTa-base fine-tuned classifier, hosted on Hugging Face as `paulgp85/econ-ai-detector-distilroberta-v3` | logit margin (AI − human) per window |
 | Rule | paper flagged if its **2nd-highest** LR probability ≥ 0.335 **and** its 2nd-highest NN margin ≥ 7.48 | flagged / not flagged |
 
 The k = 2 rule exploits a regularity in the calibration data: human false positives are
