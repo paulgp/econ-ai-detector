@@ -19,7 +19,7 @@ from scipy import sparse
 from .preprocess import cut_references, pdf_text, prose_ok, windows
 
 HERE = Path(__file__).resolve().parent
-MODELS = HERE.parent / "models"
+MODELS = HERE / "models"
 HF_MODEL = "paulgp85/econ-ai-detector-distilroberta-v3"   # override with nn_path=
 
 
